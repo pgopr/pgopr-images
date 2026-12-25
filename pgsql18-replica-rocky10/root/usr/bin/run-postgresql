@@ -53,7 +53,6 @@ if [ ! -f /pgdata/PG_VERSION ]; then
     echo "'" >> /pgdata/postgresql.conf
 
     echo "primary_slot_name = '${PG_SLOT_NAME}'" >> /pgdata/postgresql.conf
-    echo "promote_trigger_file = '/pgdata/promote.signal'" >> /pgdata/postgresql.conf
 
     cp /conf/standby.signal /pgdata/
 fi
